@@ -26,6 +26,13 @@ Auf Deutsch: Ergebnisse und Hintergründe für Berlin im [Zählwerk Berlin Datal
   <a href="https://zaehlwerk-datalab.de/">Datalab (Deutsch)</a>
 </p>
 
+<p align="center">
+  <a href="docs/img/intro/intro.mp4"><img src="docs/img/intro/intro-poster.png" width="860"
+       alt="65-second riso-style intro video: what velometer measures, how to run the pipeline yourself, and the results — click to play"></a><br>
+  <a href="docs/img/intro/intro.mp4">intro.mp4</a> (65 s, 1920×1080, with music) ·
+  <a href="docs/img/intro/intro.gif">intro.gif</a> (looping preview)
+</p>
+
 > [!NOTE]
 > All lengths are **mapped km**: what OpenStreetMap contributors have mapped, not what a city has
 > built ([ADR 0006](docs/adr/0006-mapped-km-not-built-km.md)). Mapping is more complete in some
